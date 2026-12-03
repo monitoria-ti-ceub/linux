@@ -11,39 +11,39 @@ A oficina é dividida em três ciclos. Do básico até o avançado. No final de 
 
 ## Organização do Repositório
 
-```
+```text
 linux/
-├── topics
-│	├──	Cicles/
-│	│	├── Cicle 1 - Essentials/          Ciclo I
-│	│	│   ├── aulas/              Material escrito de cada tópico
-│	│	│   ├── slides/             Apresentações utilizadas nas aulas
-│	│	│   ├── labs/               Atividades práticas
-│	│	│   ├── resources/          Materiais de apoio
-│	│	│   └── saiba_mais.md       Dúvidas comuns e aprofundamentos
-│	│	│	
-│	│	├── Cicle 2 - Core/                Ciclo II
-│	│	│   ├── aulas/
-│	│	│	├── slides/
-│	│	│	├── labs/
-│	│	│	├── resources/
-│	│	│	└── saiba_mais.md
-│	│	│	
-│	│	└── Cicle 3 - Advanced/            Ciclo III
-│	│	    ├── aulas/
-│	│		├── slides/
-│	│		├── labs/
-│	│		├── resources/
-│	│		├── saiba_mais.md
-│	│		└── decisions.md        As decisões técnicas do Ciclo III
+├── topics/
+│   ├── Cicles/
+│   │   ├── Cicle 1 - Essentials/       Ciclo I
+│   │   │   ├── aulas/                  Material escrito de cada tópico
+│   │   │   ├── slides/                 Apresentações utilizadas nas aulas
+│   │   │   ├── labs/                   Atividades práticas
+│   │   │   ├── resources/              Materiais de apoio
+│   │   │   └── saiba_mais.md           Dúvidas comuns e aprofundamentos
+│   │   │
+│   │   ├── Cicle 2 - Core/             Ciclo II
+│   │   │   └── aulas/
+│   │   │       ├── slides/
+│   │   │       ├── labs/
+│   │   │       ├── resources/
+│   │   │       └── saiba_mais.md
+│   │   │
+│   │   └── Cicle 3 - Advanced/         Ciclo III
+│   │       └── aulas/
+│   │           ├── slides/
+│   │           ├── labs/
+│   │           ├── resources/
+│   │           ├── saiba_mais.md
+│   │           └── decisions.md        As decisões técnicas do Ciclo III
 │   │
-│	└── Lesson Plans/                      Planos de ensino
-│		├── Plan Cicle 1
-│		├── Plan Cicle 2
-│		└── Plan Cicle 3
-│	
+│   └── Lesson Plans/                   Planos de ensino
+│       ├── Plan Cicle 1
+│       ├── Plan Cicle 2
+│       └── Plan Cicle 3
+│
 ├── README.md
-└── distributions.md    Guia de distribuições Linux
+└── distributions.md                    Guia de distribuições Linux
 ```
 
 ## Recomendação
