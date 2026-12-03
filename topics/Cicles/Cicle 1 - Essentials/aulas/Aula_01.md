@@ -21,4 +21,9 @@ BIOS significa Basic Input/Output System, sistema básico de entrada/saída. É 
 Em muitos computadores modernos, o termo mais correto seria UEFI, uma evolução da BIOS tradicional.
 A função principal dessa etapa é preparar a máquina para que o sistema operacional possa ser carregado. Então, a BIOS ou UEFI não é o sistema operacional em si, ela é o mecanismo de inicialização que vem antes dele.
 
+## **4. O que é EFI?**
+
+
+
+
 
