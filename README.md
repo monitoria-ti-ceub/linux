@@ -23,19 +23,19 @@ linux/
 │   │   │   └── saiba_mais.md           Dúvidas comuns e aprofundamentos
 │   │   │
 │   │   ├── Cicle 2 - Core/             Ciclo II
-│   │   │   └── aulas/
-│   │   │       ├── slides/
-│   │   │       ├── labs/
-│   │   │       ├── resources/
-│   │   │       └── saiba_mais.md
+│   │   │   ├── aulas/
+│   │   │   ├── slides/
+│   │   │   ├── labs/
+│   │   │   ├── resources/
+│   │   │   └── saiba_mais.md
 │   │   │
 │   │   └── Cicle 3 - Advanced/         Ciclo III
-│   │       └── aulas/
-│   │           ├── slides/
-│   │           ├── labs/
-│   │           ├── resources/
-│   │           ├── saiba_mais.md
-│   │           └── decisions.md        As decisões técnicas do Ciclo III
+│   │       ├── aulas/
+│   │       ├── slides/
+│   │       ├── labs/
+│   │       ├── resources/
+│   │       ├── saiba_mais.md
+│   │       └── decisions.md        As decisões técnicas do Ciclo III
 │   │
 │   └── Lesson Plans/                   Planos de ensino
 │       ├── Plan Cicle 1
