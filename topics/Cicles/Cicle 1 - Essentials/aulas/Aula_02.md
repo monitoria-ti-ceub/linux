@@ -1,32 +1,43 @@
-## **1. Interface Gráfica**
+## 1. Interface gráfica
 
-A interface gráfica, ou GUI (Graphic User Interface), é a forma visual de interação com o sistema operacional. É aquilo que permite ao usuário usar o computador por meio de janelas, ícones, menus, botôes, barras e ponteiro do mouse, em vez de depender apenas de comandos de texto.
+A **interface gráfica**, ou GUI (_Graphical User Interface_), permite interagir com o computador por meio de elementos visuais, como janelas, ícones, menus, botões e ponteiro do mouse.
 
-Ela existe para tornar a interação com o sistema mais intuitiva. Em vez de lembrar o nome exato de um comando para abrir um programa ou acessar uma pasta, o usuário pode clicar em elementos visuais que representam essas ações.
+Por exemplo, para abrir uma pasta, você pode clicar nela em um gerenciador de arquivos. Essa ação visual corresponde a operações que o sistema realiza com arquivos e diretórios.
 
-No linux, a interface gráfica tem uma característica muito importante: ela é mais separada do restante do sistema do que vocês pensam. O sistema pode funcionar sem interface gráfica, mas existem várias interfaces gráficas diferentes. A interface sozinha não define a identidade do sistema.
+A interface gráfica é uma forma de interagir com o sistema operacional, mas não é o sistema operacional inteiro. Em muitas distribuições Linux, ela pode ser instalada, removida ou substituída sem trocar o kernel.
 
-No Windows, o usuário comum tende a perceber o sistema como um pacote mais fechado, mais unificado. No Linux, há mais modularidade, o ambiente gráfico pode ser trocado, alterado ou até nem existir.
+### Ambientes de desktop e gerenciadores de janelas
 
-No Linux, não falamos apenas em "a interface gráfica" mas em ambientes gráficos, desktop environments e window managers.
+No Linux existem diferentes componentes gráficos, que podem ser combinados de formas variadas:
 
-Alguns exemplos:
-- GNOME
-- KDE Plasma
-- XFCE
-- LXQt
-- Cinnamon
-- Hyprland
-- Niri
+- Um **ambiente de desktop** reúne componentes para oferecer uma experiência gráfica completa — normalmente inclui painel, menus, configurações e aplicativos. Exemplos: GNOME, KDE Plasma, Xfce, LXQt e Cinnamon.
+- Um **gerenciador de janelas** organiza e controla as janelas abertas: posição, tamanho, foco e atalhos. Em algumas configurações, ele é usado junto a outros componentes; em outras, faz parte de uma experiência mais completa.
 
-Todos cumprem uma função parecida: oferecer ao usuário uma experiência visual para interagir com o sistema. Mas eles mudam em aparência, ferramentas, consumo de recursos e filosofia de uso.
+Alguns projetos, como Hyprland e Niri, oferecem ambientes gráficos baseados em Wayland com gerenciamento de janelas em mosaico. Eles não são equivalentes a ambientes completos como GNOME ou KDE Plasma, embora possam ser usados para montar uma experiência de desktop.
+
+As opções variam em aparência, recursos, consumo de recursos e formas de interação. Também é possível usar um sistema Linux sem interface gráfica, por exemplo, em muitos servidores que são administrados remotamente.
+
+> **Importante:** usar Linux não significa necessariamente usar uma interface gráfica específica. A distribuição e a configuração escolhidas determinam quais componentes gráficos estão disponíveis.
 
 ## 2. Terminal
 
-O terminal é uma interface textual que permite conversar com o sistema por comandos.
+Um **terminal** é um programa que oferece uma interface textual para interagir com o sistema. Nele, você digita comandos e lê os resultados apresentados como texto.
 
-Em vez de clicar em elementos visuais, descrevemos explicitamente o que queremos que o sistema faça. Por isso, exige mais clareza e mais atenção, mas em troca, oferece muito controle.
+Por exemplo, o comando `pwd` mostra o diretório em que você está. Já `ls` lista arquivos e diretórios. Em vez de escolher uma ação em um menu, você escreve instruções de forma explícita.
 
-Terminal é a interface onde você digita
-Shell é o programa que interpreta o que você digitou
-Prompt é a parte visual que indica que a shell está esperando um comandoO
+O terminal é útil para tarefas repetitivas, automação, administração remota e diagnóstico. Também permite combinar ferramentas para realizar operações mais complexas. Porém, é importante entender os comandos antes de executá-los: alguns podem modificar ou apagar arquivos.
+
+## 3. Terminal, shell e prompt
+
+Esses três termos estão relacionados, mas significam coisas diferentes:
+
+- **Terminal:** a janela ou programa que mostra a interface textual e recebe o que você digita.
+- **Shell:** o programa que interpreta os comandos e solicita ao sistema que os execute. Bash e Zsh são exemplos de shells.
+- **Prompt:** o texto ou símbolo que aparece quando o shell está pronto para receber um comando.
+
+Por exemplo, em um prompt como:
+
+```text
+iseiko@ryujin:~$
+```
+
