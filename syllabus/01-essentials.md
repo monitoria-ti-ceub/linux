@@ -2,12 +2,12 @@
 
 ## Conteúdo Programático
 
-<h3 align="center">1. O que é um sistema operacional?</h3>
+<h3 align="center"> 1. O que é um sistema operacional?</h3>
 - Definição de SO;
 - O papel do SO na comunicação entre hardware e software;
 - As principais funções de um sistema operacional.
 
-<h3 align="center">2. Windows vs. Linux</h3>
+<h3 align="center"> 2. Windows vs. Linux</h3>
 - As diferenças conceituais e práticas;
 - Software proprietário e software livre;
 - Os principais usos do Linux e do Windows;
