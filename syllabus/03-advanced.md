@@ -1,6 +1,7 @@
 # Ciclo III - Avançado
 
 <h3 align="center">27. Compilação do Kernel Linux</h3>
+
 - Código-fonte;
 - Configuração do Kernel;
 - Selecionando drivers e módulos essenciais;
@@ -11,6 +12,7 @@
 - Otimização.
 
 <h3 align="center">28. Criação de um Sistema de Arquivos Raiz</h3>
+
 - Diretórios e binários essenciais;
 - Dependências;
 - Bibliotecas compartilhadas necessárias;
@@ -21,6 +23,7 @@
 - `tar`, `cpio`.
 
 <h3 align="center">29. Bootloader e Inicialização Customizada</h3>
+
 - GRUB;
 - Entradas de boot customizadas;
 - Parâmetros de kernel;
@@ -31,6 +34,7 @@
 - U-Boot.
 
 <h3 align="center">30. Integração de Ferramentas Essenciais</h3>
+
 - Compilando ferramentas: `busybox`;
 - Compilando shells alternativos: `dash`, `zsh`;
 - Compilando editores: `nano`, `vim`;
@@ -42,6 +46,7 @@
 - Criando symlinks para compatibilidade.
 
 <h3 align="center">31. Configuração de Rede e Serviços Básicos</h3>
+
 - Configuração de rede: interfaces, IP, DNS, gateway;
 - Arquivos de configuração;
 - Ferramentas de rede;
@@ -53,6 +58,7 @@
 - DNS local.
 
 <h3 align="center">32. Gerenciamento de Pacotes Customizado</h3>
+
 - Escolhendo um gerenciador;
 - Como organizar pacotes;
 - Criando pacotes;
@@ -64,6 +70,7 @@
 - Atualizações.
 
 <h3 align="center">33. Otimização, Segurança e Finalização</h3>
+
 - Auditoria de segurança;
 - Hardening;
 - Otimização de performance;
@@ -75,6 +82,7 @@
 - Versionamento.
 
 <h3 align="center">34. Distribuição e Deployment</h3>
+
 - Hospedando a distribuição;
 - Criando checksums e assinaturas;
 - Documentação;
