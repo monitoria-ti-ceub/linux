@@ -1,4 +1,10 @@
-# 20. Usuários, Grupos e Permissões
+## **19. Estrutura do Linux**
+- Hierarquia do sistema de arquivos;
+- Diretórios como `/bin`, `/usr`, `/etc`, `/lib`, `/boot`, `/dev`, `/proc`, `/sys`, `/run`, `/tmp`, `var`;
+- O que é essencial em um sistema funcional?
+- A diferença entre arquivos comuns, pseudoarquivos e device nodes.
+
+## 20. Usuários, Grupos e Permissões
 
 Linux foi projetado como um sistema multiusuário. A segurança e o isolamento entre os processos e os dados de diferentes usuários dependem de um sistema robusto de controle de acesso.
 

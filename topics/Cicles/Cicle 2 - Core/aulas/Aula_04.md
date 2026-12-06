@@ -1,4 +1,4 @@
-20. Boot e Inicialização do Sistema
+## **23. Boot e Inicialização do Sistema**
 
 O processo de boot é uma cascata de etapas, cada uma preparando o ambiente para a próxima.
 

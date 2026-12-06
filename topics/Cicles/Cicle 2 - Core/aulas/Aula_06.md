@@ -1,4 +1,4 @@
-23. Software, Dependências e Pacotes
+## **26. Software, Dependências e Pacotes**
 
 Quando você instala um programa, ele (geralmente) depende de bibliotecas. Sem um gerenciador de pacotes, você teria que descobrir e instalar cada dependência manualmente, na ordem correta, evitando conflitos de versão. É o "inferno das dependências".
 

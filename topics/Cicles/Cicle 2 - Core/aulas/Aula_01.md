@@ -26,3 +26,5 @@ Ferramentas como `cat`, `less`, `head`, `tail`, `grep`, `wc`, `sort`, `cut`, nã
 - `cut`: extrai partes de linhas estruturadas.
 
 Um script é um arquivo de texto que contém uma sequência de instruções que podem ser executadas por um interpretador, como o Bash. Em vez de repetir manualmente uma série de comandos, o usuário pode registrá-los de uma vez. O script é um passo na direção da automação, da reprodutibilidade e da documentação de procedimentos.
+
+## **18. Edição de Arquivos de Texto**
