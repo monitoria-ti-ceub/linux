@@ -1,7 +1,7 @@
 # Oficina de Linux
 
 A oficina é dividida em três ciclos. Do básico até o avançado. No final de tudo, vocês vão ter construído uma distribuição Linux do zero.
-É difícil tlgd, mas se o seu coração é puro e suas intenções são boas. Vocês vão conseguir. Nós vamos conseguir.
+É difícil tlgd, mas se o seu coração é puro e suas intenções são boas, vocês vão conseguir. Nós vamos conseguir.
 
 ## Os Ciclos
 
@@ -12,13 +12,12 @@ A oficina é dividida em três ciclos. Do básico até o avançado. No final de 
 ## Organização do Repositório
 
 ```
-noturno/
+linux/
 ├── 01-essentials/          Ciclo I
 │   ├── aulas/              Material escrito de cada tópico
 │   ├── slides/             Apresentações utilizadas nas aulas
 │   ├── labs/               Atividades práticas
 │   ├── resources/          Materiais de apoio
-│   ├── plano.md            Plano de ensino
 │   └── saiba_mais.md       Dúvidas comuns e aprofundamentos
 │
 ├── 02-core/                Ciclo II
@@ -26,7 +25,6 @@ noturno/
 │   ├── slides/
 │   ├── labs/
 │   ├── resources/
-│   ├── plano.md
 │   └── saiba_mais.md
 │
 ├── 03-advanced/            Ciclo III
@@ -34,14 +32,25 @@ noturno/
 │   ├── slides/
 │   ├── labs/
 │   ├── resources/
-│   ├── plano.md
-│   ├── saiba_mais.md
 │   └── decisions.md        As decisões técnicas do Ciclo III
+|
+├── syllabus/               Planos de ensino
 │
-└── docs/
-    ├── README.md
-    └── distributions.md    Guia de distribuições Linux
+├── docs/
+│    └── distributions.md   Guia de distribuições Linux
+|
+├── resources/              Materiais de apoio
+│
+└── README.md
 ```
+
+## Convenção de Nomes
+Os nomes das pastas e dos arquivos estão em inglês mas o conteúdo é em português.
+
+- Nomes de pastas/arquivos sem acento e sem espaço são boa prática;
+- O terminal agradece;
+- É o padrão da comunidade;
+- Escrever uma palavra em português sem a acentuação correta me faz sofrer.
 
 ## Recomendação
 Não se contente decorando comandos e conceitos, o objetivo não é apenas saber usar o sistema mas enxergar a lógica que conecta seus componentes e sustena seu funcionamento.
