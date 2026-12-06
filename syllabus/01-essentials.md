@@ -1,4 +1,4 @@
-# Ciclo I - Essenciais
+# Ciclo I - Essentials
 
 ## Conteúdo Programático
 
