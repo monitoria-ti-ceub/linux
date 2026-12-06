@@ -1,4 +1,4 @@
-# Ciclo I - Essentials
+# Cicle I - Essentials
 
 ## Conteúdo Programático
 
@@ -99,3 +99,5 @@
 - A importância das permissões;
 - Atualizações e gerenciamento de pacotes;
 - Noções introdutórias de boas práticas de segurança.
+
+Continue em [[Plan Cicle 2]]

@@ -62,3 +62,5 @@
 - A diferença entre instalar, extrair e compilar;
 - Uso da máquina virtual como laboratório;
 - Ambiente para experimentação estrutural.
+
+Continue em [[Plan Cicle 3]]
